@@ -49,3 +49,4 @@
       * For group 4: todolistmanualfour    
    * (If not exist yet) Add the gamified to-do-list application to the new space
 10. (If not exist yet) Add Gamification visualization widget (https://rwth-acis.github.io/Gamification-Visualization-Frontend/widget.xml) to the space that contains the gamified to-do-list application.
+11. Go back to [home](https://github.com/CAE-Gamified/Evaluation_Gamification_Framework/wiki)and continue to the next step
