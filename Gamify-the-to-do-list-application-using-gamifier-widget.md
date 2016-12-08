@@ -6,7 +6,13 @@
       <p align="center">
       <img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifierstep.PNG" width="400">
       </p>
-      1. (If not created or configured) [Configure the game elements](https://github.com/rwth-acis/Gamification-Framework/wiki/Configure-the-Game-Elements) in gamification manager space
+      1. (If not created or configured) [Configure the game elements](https://github.com/rwth-acis/Gamification-Framework/wiki/Configure-the-Game-Elements) in gamification manager space. To gamify the to-do-list application, you need to create a game and configure its game elements using gamification manager first. In this evaluation, the game of to-do-list application is already created and configured. Below are the game name for each group:
+
+        * For group 1: todolistone
+        * For group 2: todolisttwo
+        * For group 3: todolistthree
+        * For group 4: todolistfour
+
       2. Load data (application model and actions of gamification)
    2. Integrate
       <p align="center">
@@ -19,6 +25,10 @@
       </p>
       1. Check *Generate space* checkbox if you want to create a new space contains *gamification visualization widget* and the *gamified application widget*
       2. Define new gamified version repository and space name
+         * For group 1: todolistaopone
+         * For group 2: todolistaoptwo
+         * For group 3: todolistaopthree
+         * For group 4: todolistaopfour
       3. Deploy!
       4. Go to the new space or create a new space (If not generated) and add *gamification visualization widget* and the *gamified application widget*
 4. Try the gamified to-do-list application
