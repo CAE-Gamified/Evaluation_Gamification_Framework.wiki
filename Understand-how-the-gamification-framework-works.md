@@ -19,3 +19,5 @@
 * Creating a game and configuring the game elements
    * To gamify an application, you have to create a game in [gamification manager](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanager)
    * How to configure the game elements of a game can be found [here](https://github.com/rwth-acis/Gamification-Framework/wiki/Configure-the-Game-Elements)
+
+* Go back to [home](https://github.com/CAE-Gamified/Evaluation_Gamification_Framework/wiki) if you have finished this task
