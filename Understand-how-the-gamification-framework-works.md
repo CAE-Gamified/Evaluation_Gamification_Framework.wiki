@@ -17,9 +17,5 @@
   * Implemented as Web services
 
 * Creating a game and configuring the game elements
-   * To gamify an application, you have to create a game in gamification manager
-     * For group one: [Gamification Manager Group 1](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanagerevalone)
-     * For group two: [Gamification Manager Group 2](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanagerevaltwo)
-     * For group three: [Gamification Manager Group 3](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanagerevalthree)
-     * For group four: [Gamification Manager Group 4](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanagerevalfour)
+   * To gamify an application, you have to create a game in [gamification manager](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanager)
    * How to configure the game elements of a game can be found [here](https://github.com/rwth-acis/Gamification-Framework/wiki/Configure-the-Game-Elements)
