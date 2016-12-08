@@ -1,4 +1,4 @@
-1. To gamify the to-do-list application, you need to create a game and configure its game elements using gamification manager first. In this evaluation, the game of to-do-list application is already created and configured. 
+1. To gamify the to-do-list application, you need to create a game and configure its game elements using gamification manager first. In this evaluation, the game of to-do-list application is already created and configured  based on this [[scenario |Scenario of To-do-list Game]]. 
 
 2. You can select your group's game in [gamification manager](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanager) and look at the configured game elements. Below are the game name for each group:
 
