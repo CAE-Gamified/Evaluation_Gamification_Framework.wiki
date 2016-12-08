@@ -15,27 +15,37 @@
 
 4. Clone [Gamifierjs](https://github.com/CAE-Gamified/Gamifierjs) repository
 5. Copy *gamification* folder in Gamifierjs repository to your application folder
-6. Include Gamifierjs files in widget.xml :
-```
-<script type="text/javascript" src="{URL path}/gamification/aop.pack.js"></script>
-<script type="text/javascript" src="{URL path}/gamification/gamifier.js"></script>
-<script type="text/javascript" src="{URL path}/gamification/oidc-widget.js"></script>
-```
+6. Include Gamifierjs files in widget.xml before \</head\> tag:
 
+   ```
+      <script type="text/javascript" src="{URL path}/gamification/aop.pack.js"></script>
+      <script type="text/javascript" src="{URL path}/gamification/gamifier.js"></script>
+      <script type="text/javascript" src="{URL path}/gamification/oidc-widget.js"></script>
+   ```
 7. Create new global variables in your to-do-list JavaScript application file that specify game ID and end point URL of Gamification Visualization Service (http://gaudi.informatik.rwth-aachen.de:8086/) in your application js file :
-```
-var gameId = '<GAME_ID>', epURL = '<END_POINT_URL>';
-```
-For example:
-```
-var gameId = 'todolistapp', epURL = 'http://gaudi.informatik.rwth-aachen.de:8086/';
-```
 
+   ```
+      var gameId = '<GAME_ID>', epURL = '<END_POINT_URL>';
+   ```
+   For example:
+   ```
+      var gameId = 'todolistapp', epURL = 'http://gaudi.informatik.rwth-aachen.de:8086/';
+   ```
 8. Call trigger action wherever you need in your code with this line :
-```
-Gamifier.triggerAction('<actionId>');
-```
-For example:
-```
-Gamifier.triggerAction('addAction');
-```
+
+   ```
+      Gamifier.triggerAction('<actionId>');
+   ```
+   For example:
+   ```
+      Gamifier.triggerAction('addAction');
+   ```
+9. Deploy the gamified to-do-list application.
+   * Push back to GitHub
+   * (If not exist yet) Create a new space in (http://gaudi.informatik.rwth-aachen.de:8073/spaces/) with the name : 
+      * For group 1: todolistmanualone
+      * For group 2: todolistmanualtwo
+      * For group 3: todolistmanualthree
+      * For group 4: todolistmanualfour    
+   * (If not exist yet) Add the gamified to-do-list application to the new space
+10. (If not exist yet) Add Gamification visualization widget (https://rwth-acis.github.io/Gamification-Visualization-Frontend/widget.xml) to the space that contains the gamified to-do-list application.
