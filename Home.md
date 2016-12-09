@@ -13,7 +13,7 @@ In this evaluation, you are divided into four groups. The task is gamifying an a
   * For group 4: [todolistfour](http://gaudi.informatik.rwth-aachen.de:8073/spaces/todolistfour)
 
 2. [[Understand how the gamification framework works |Understand how the gamification framework works]]
-2. [[Understand how to configure the game elements |Understand how to configure the game elements]]
-3. [[Gamify the to-do-list application manually using gamifier.js |Gamify the to-do-list application manually using gamifier.js]]
-4. [[Gamify the to-do-list application using gamifier widget |Gamify the to-do-list application using gamifier widget]]
-5. Fill in the questionnaire [here](https://steen.informatik.rwth-aachen.de:9080/mobsos-surveys/surveys/48)
+3. [[Understand how to configure the game elements |Understand how to configure the game elements]]
+4. [[Gamify the to-do-list application manually using gamifier.js |Gamify the to-do-list application manually using gamifier.js]]
+5. [[Gamify the to-do-list application using gamifier widget |Gamify the to-do-list application using gamifier widget]]
+6. Fill in the questionnaire [here](https://steen.informatik.rwth-aachen.de:9080/mobsos-surveys/surveys/48)
