@@ -20,7 +20,7 @@
       <p align="center">
       <img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifierstep.PNG" width="400">
       </p>
-      1. (If not created or configured) [Configure the game elements](https://github.com/rwth-acis/Gamification-Framework/wiki/Configure-the-Game-Elements) in [gamification manager](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanager). To gamify the to-do-list application, you need to create a game and configure its game elements using gamification manager first. In this evaluation, the game of to-do-list application is already created and configured based on this [[scenario |Scenario of To-do-list Game]]. Below are the game name for each group:
+      1. (If not created or configured) [Configure the game elements](https://github.com/rwth-acis/Gamification-Framework/wiki/Configure-the-Game-Elements) in [gamification manager](http://gaudi.informatik.rwth-aachen.de:8073/spaces/gamificationmanager). To gamify the to-do-list application, you need to create a game and configure its game elements using gamification manager first. In this evaluation, the game of to-do-list application is already created and configured based on this [[scenario |Scenario of To-do-list Game]]. Feel free to modify the game elements configuration of your group. Below are the game name for each group:
 
         * For group 1: todolistone
         * For group 2: todolisttwo
