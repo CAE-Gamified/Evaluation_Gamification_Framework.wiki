@@ -1,7 +1,17 @@
 
 1. Go to CAE Frontend Component Generator Space
+
+   * CAE frontend component generator space:
+
+     * For group 1: [CAE Frontend Component Generator Eval Space One](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalone)
+     * For group 2: [CAE Frontend Component Generator Eval Space Two](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevaltwo)
+     * For group 3: [CAE Frontend Component Generator Eval Space Three](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalthree)
+     * For group 4: [CAE Frontend Component Generator Eval Space Four](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalfour)
+
 2. Load an application model using *Frontend component persistence widget* or create a new application model and store it. Application name:
 
+
+   * Game name:
          * For group 1: ToDoListOne
          * For group 2: ToDoListTwo
          * For group 3: ToDoListThree
