@@ -10,12 +10,6 @@ In this evaluation, you are divided into four groups. The task is gamifying an a
   * For group 3: [todolistthree](http://gaudi.informatik.rwth-aachen.de:8073/spaces/todolistthree)
   * For group 4: [todolistfour](http://gaudi.informatik.rwth-aachen.de:8073/spaces/todolistfour)
 
-* CAE frontend component generator space:
-
-  * For group 1: [CAE Frontend Component Generator Eval Space One](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalone)
-  * For group 2: [CAE Frontend Component Generator Eval Space Two](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevaltwo)
-  * For group 3: [CAE Frontend Component Generator Eval Space Three](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalthree)
-  * For group 4: [CAE Frontend Component Generator Eval Space Four](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalfour)
 
 # Tasks
 
