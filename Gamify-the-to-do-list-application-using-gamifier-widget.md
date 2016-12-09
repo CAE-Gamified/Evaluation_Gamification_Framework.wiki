@@ -8,15 +8,14 @@
      * For group 3: [CAE Frontend Component Generator Eval Space Three](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalthree)
      * For group 4: [CAE Frontend Component Generator Eval Space Four](http://gaudi.informatik.rwth-aachen.de:8073/spaces/caefrontendcomponentevalfour)
 
-2. Load an application model using *Frontend component persistence widget* or create a new application model and store it. Application name:
-
+2. Load an application model using *Frontend component persistence widget* or create a new application model and store it (Please don't click the store button in *Frontend component persistence widget*, otherwise the refined code in repository will be replaced by the new code).
 
    * Game name:
-         * For group 1: ToDoListOne
-         * For group 2: ToDoListTwo
-         * For group 3: ToDoListThree
-         * For group 4: ToDoListFour
-3. Go to gamifier widget
+         * For group 1: ToDoListOne, Version: 0.1
+         * For group 2: ToDoListTwo, Version: 0.1
+         * For group 3: ToDoListThree, Version: 0.1
+         * For group 4: ToDoListFour, Version: 0.1
+3. Go to gamifier widget and follow the steps in the widget
    1. Design
       <p align="center">
       <img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifierstep.PNG" width="400">
