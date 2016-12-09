@@ -1,6 +1,7 @@
 
 1. Go to CAE Frontend Component Generator Space
 2. Load an application model using *Frontend component persistence widget* or create a new application model and store it. Application name:
+
          * For group 1: ToDoListOne
          * For group 2: ToDoListTwo
          * For group 3: ToDoListThree
