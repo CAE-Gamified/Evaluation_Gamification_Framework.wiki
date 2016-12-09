@@ -18,7 +18,6 @@
 6. Include Gamifierjs files in widget.xml before \</head\> tag:
 
    ```
-      <script type="text/javascript" src="{URL path}/gamification/aop.pack.js"></script>
       <script type="text/javascript" src="{URL path}/gamification/gamifier.js"></script>
       <script type="text/javascript" src="{URL path}/gamification/oidc-widget.js"></script>
    ```
