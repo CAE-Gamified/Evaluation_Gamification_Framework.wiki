@@ -1,5 +1,5 @@
 
-1. Go to CAE Frontend Component Generator Space
+1. Go to CAE Frontend Component Generator Space and log in using Learning layers account (Make a new account if you don't have one).
 
    * CAE frontend component generator space:
 
